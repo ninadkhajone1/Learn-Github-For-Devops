@@ -1,7 +1,8 @@
-def my_fucntion():
-    a = 5
-    b =5
-    
-    return d
+def my_function():
 
-my_fucntion()
+
+    a = 5
+    return a
+
+
+my_function()
