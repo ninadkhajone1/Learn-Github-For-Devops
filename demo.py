@@ -1,8 +1,8 @@
 def my_function():
 
     a = 5
-    password="agog@123"
-    return a + password
+    
+    return a 
 
 
 my_function()
